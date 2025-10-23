@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "stock-trading": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/stock-mcp/build/index.js"
+      ]
+    }
+  }
+}
